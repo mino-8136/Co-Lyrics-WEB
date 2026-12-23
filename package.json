@@ -25,7 +25,7 @@
     "minimatch": "^3.1.5",
     "p5": "^1.11.13",
     "picomatch": "^2.3.2",
-    "pinia": "^2.3.1",
+    "pinia": "^3.0.0",
     "pinia-plugin-persistedstate": "^4.7.1",
     "postcss": "^8.5.10",
     "rollup": "^4.71.1",
