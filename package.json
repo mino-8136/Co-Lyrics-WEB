@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "build-only": "vite build",
     "type-check": "vue-tsc --build --force",
-    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore",
+    "test:e2e": "playwright test",
+    "lint": "eslint . --fix",
     "format": "prettier --write src/"
   },
   "dependencies": {
@@ -29,28 +30,30 @@
     "postcss": "^8.5.10",
     "rollup": "^4.60.1",
     "shell-quote": "^1.8.4",
-    "vercel": "^54.13.0",
     "vue": "^3.4.21",
     "vue-router": "^4.3.0",
     "vuetify": "^3.6.8",
     "wavesurfer.js": "^7.8.2"
   },
   "devDependencies": {
-    "@rushstack/eslint-patch": "^1.8.0",
+    "@playwright/test": "^1.66.0",
     "@tsconfig/node20": "^20.1.4",
     "@types/node": "^20.12.5",
     "@types/p5": "^1.7.6",
     "@vitejs/plugin-vue": "^6.0.7",
-    "@vue/eslint-config-prettier": "^9.0.0",
-    "@vue/eslint-config-typescript": "^13.0.0",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/tsconfig": "^0.5.1",
-    "eslint": "^8.57.0",
-    "eslint-plugin-vue": "^9.23.0",
-    "npm-run-all2": "^6.1.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "npm-run-all2": "^8.0.4",
     "prettier": "^3.2.5",
     "typescript": "^5.9.2",
     "vite": "^8.0.16",
     "vite-plugin-vue-devtools": "^8.1.2",
     "vue-tsc": "^3.3.5"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }

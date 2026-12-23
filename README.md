@@ -50,3 +50,13 @@ npm run dev
 ```sh
 npm run build
 ```
+
+### 画面の自動テスト
+
+ビルドした画面を実際のブラウザで操作し、主な機能が動くことを確認します。PR を作ると GitHub Actions でも自動で実行されます。
+
+```sh
+npx playwright install chromium  # 初回のみ
+npm run build
+npm run test:e2e
+```

@@ -53,7 +53,7 @@ import { ref, computed } from 'vue'
 import gsap from 'gsap'
 
 const showPanel = defineModel<boolean>('show', { required: true })
-const easingType = defineModel<String | undefined>('easing', { required: true, default: 'linear' })
+const easingType = defineModel<string | undefined>('easing', { required: true, default: 'linear' })
 
 const width = 100
 const height = 120

@@ -1,0 +1,200 @@
+[
+  {
+    "id": 0,
+    "start": 0,
+    "end": 60,
+    "layer": 0,
+    "type": "shape",
+    "standardRenderSettings": {
+      "X": {
+        "keyframes": [
+          {
+            "value": 0,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "Y": {
+        "keyframes": [
+          {
+            "value": 0,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "relativeX": 0,
+      "relativeY": 0,
+      "scale": {
+        "keyframes": [
+          {
+            "value": 100,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "opacity": {
+        "keyframes": [
+          {
+            "value": 100,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "angle": {
+        "keyframes": [
+          {
+            "value": 0,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      }
+    },
+    "shapeSettings": {
+      "width": {
+        "keyframes": [
+          {
+            "value": 200,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "height": {
+        "keyframes": [
+          {
+            "value": 200,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "fill_color": "#D3D3D3",
+      "shape": "四角形"
+    },
+    "styleSettings": {
+      "effects": []
+    },
+    "animationSettings": {
+      "effects": []
+    }
+  },
+  {
+    "id": 1,
+    "start": 0,
+    "end": 60,
+    "layer": 1,
+    "type": "text",
+    "standardRenderSettings": {
+      "X": {
+        "keyframes": [
+          {
+            "value": 0,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "Y": {
+        "keyframes": [
+          {
+            "value": 0,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "relativeX": 0,
+      "relativeY": 0,
+      "scale": {
+        "keyframes": [
+          {
+            "value": 100,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "opacity": {
+        "keyframes": [
+          {
+            "value": 100,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "angle": {
+        "keyframes": [
+          {
+            "value": 0,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      }
+    },
+    "textSettings": {
+      "text": "サンプル",
+      "font": "Noto Sans JP Medium",
+      "fill_color": "#ffffff",
+      "spacing_x": {
+        "keyframes": [
+          {
+            "value": 80,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "spacing_y": {
+        "keyframes": [
+          {
+            "value": 80,
+            "frame": 0,
+            "id": "0"
+          }
+        ],
+        "isGraphOpen": false
+      },
+      "textSize": 80,
+      "align_x": "中央揃え",
+      "align_y": "中央揃え",
+      "isVertical": false,
+      "individual_object": true
+    },
+    "styleSettings": {
+      "effects": []
+    },
+    "animationSettings": {
+      "effects": [
+        {
+          "name": "フェードイン",
+          "parameters": {
+            "time": 10,
+            "interval": 1,
+            "out": false
+          },
+          "id": "my07htuw0.asenv4logc5"
+        }
+      ]
+    }
+  }
+]
