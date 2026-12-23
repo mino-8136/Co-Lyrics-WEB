@@ -34,7 +34,7 @@ export const useObjectStore = defineStore('objects', {
     }
   },
   persist: {
-    afterHydrate(store) {
+    afterHydrate({ store }) {
       if ('objects' in store) {
         store.objects = (store.objects as any).map((object: RenderObject) =>
           createObjectFromJson(object)

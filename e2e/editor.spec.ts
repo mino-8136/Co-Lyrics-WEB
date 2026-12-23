@@ -93,3 +93,21 @@ test('再読み込みしても編集内容が残る', async ({ page }) => {
   await expect(bars(page)).toHaveCount(2)
   expect((await saveProject(page)).objects).toEqual(before.objects)
 })
+
+test('再読み込みした後も続けて編集できる', async ({ page }) => {
+  await chooseFile(page, '別のファイルを開く', sample)
+  await expect(bars(page)).toHaveCount(2)
+  await page.reload()
+
+  const input = bars(page).locator('input.text')
+  await expect(input).toHaveValue('サンプル')
+
+  // 選択すると設定項目が表示され、変更がタイムラインに反映される
+  const text = layer(page, 1).locator('.object')
+  const box = (await text.boundingBox())!
+  await text.click({ position: { x: box.width - 12, y: box.height - 4 } })
+  await expect(page.locator('.setting-panel').getByText('拡大率')).toBeVisible()
+  await page.getByRole('tab', { name: 'テキスト' }).click()
+  await page.locator('.setting-panel textarea').fill('続きを編集')
+  await expect(input).toHaveValue('続きを編集')
+})
