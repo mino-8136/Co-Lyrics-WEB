@@ -19,21 +19,7 @@ const useStore = defineStore('store', {
       this.counter++
     },
   },
-  persist: {
-    beforePersist: (store) => {
-      console.log(`about to persist`, store)
-    },
-    afterPersist: (store) => {
-      console.log(`just persisted`, store)
-    },
-    beforeHydrate: (ctx) => {
-      console.log('about to hydrate', ctx)
-    },
-    afterHydrate: (ctx) => {
-      console.log(`about to restore`, ctx)
-    },
-    
-  },
+  persist: true,
 })
 
 const store = useStore()
