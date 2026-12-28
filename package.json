@@ -30,17 +30,17 @@
     "postcss": "^8.5.10",
     "rollup": "^4.71.1",
     "shell-quote": "^1.8.4",
-    "vue": "^3.4.21",
+    "vue": "^3.5.48",
     "vue-router": "^4.6.5",
     "vuetify": "^3.13.8",
     "wavesurfer.js": "^7.12.12"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tsconfig/node20": "^20.1.11",
     "@types/node": "^20.12.5",
     "@types/p5": "^1.7.7",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/tsconfig": "^0.9.1",
@@ -51,7 +51,7 @@
     "typescript": "^5.9.3",
     "vite": "^8.0.16",
     "vite-plugin-vue-devtools": "^8.2.1",
-    "vue-tsc": "^3.4.2"
+    "vue-tsc": "^3.4.4"
   },
   "engines": {
     "node": "24.x"
